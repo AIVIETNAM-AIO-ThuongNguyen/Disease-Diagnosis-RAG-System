@@ -116,6 +116,22 @@ Contributions recorded per the **CRediT** taxonomy, based on verifiable evidence
 | **Vương Đình Minh Trí** | Tech Leader | Architecture & DevOps; OpenSearch ingest mapping; tech-lead PR reviews |
 | **Hoàng Phước Nguyên** | AI Engineer (Data) | Knowledge base v1 (49 disease cards, ICD-10 IDs, severity 1–5); shared symptom-normalization function; eval-set de-duplication |
 
+### Citation
+
+If you use this software or refer to the Phase 1 study, please cite all five **Team Med_Pharm_Bio_Nexus** contributors (see [`CITATION.cff`](./CITATION.cff) and [`TEAM.md`](./TEAM.md)) and acknowledge the upstream repository [`AIVIETNAM-AIO-Lucyna/Disease-Diagnosis-RAG-System`](https://github.com/AIVIETNAM-AIO-Lucyna/Disease-Diagnosis-RAG-System):
+
+```bibtex
+@software{nguyen2026ddxrag,
+  author  = {Nguyen, Van Thuong and Nguyen, Minh Tu and Nguyen, Thi Diem Huong and Vuong, Dinh Minh Tri and Hoang, Phuoc Nguyen},
+  title   = {Disease Diagnosis RAG System: Evidence-Grounded Symptom Retrieval on DDXPlus},
+  version = {0.1.0},
+  year    = {2026},
+  month   = jul,
+  url     = {https://github.com/AIVIETNAM-AIO-Lucyna/Disease-Diagnosis-RAG-System},
+  note    = {AIO Vietnam 2026, Team Med\_Pharm\_Bio\_Nexus (Phase 1); personal fork at https://github.com/AIVIETNAM-AIO-ThuongNguyen/Disease-Diagnosis-RAG-System}
+}
+```
+
 ---
 
 ## 🇻🇳 Tiếng Việt
@@ -221,6 +237,10 @@ Ghi nhận đóng góp theo chuẩn **CRediT**, dựa trên bằng chứng kiể
 | **Nguyễn Thị Diễm Hương** | QA / Reviewer | Chỉ số QA (Tier-1.5 ICD-10 Hit@1, MSR, NDCG@5, bootstrap CI); ablation; QA & hiệu đính toàn báo cáo |
 | **Vương Đình Minh Trí** | Tech Leader | Kiến trúc & DevOps; mapping ingest OpenSearch; review PR ở vai trò tech-lead |
 | **Hoàng Phước Nguyên** | AI Engineer (Data) | Knowledge base v1 (49 thẻ bệnh, ID theo ICD-10, severity 1–5); hàm chuẩn hoá triệu chứng dùng chung; khử trùng eval set |
+
+### Trích dẫn
+
+Nếu sử dụng mã nguồn hoặc tham khảo nghiên cứu Phase 1, vui lòng trích dẫn đầy đủ cả 5 thành viên **Nhóm Med_Pharm_Bio_Nexus** theo chuẩn CRediT tại [`CITATION.cff`](./CITATION.cff) (chi tiết đóng góp trong [`TEAM.md`](./TEAM.md)) và ghi nhận nguồn repo gốc [`AIVIETNAM-AIO-Lucyna/Disease-Diagnosis-RAG-System`](https://github.com/AIVIETNAM-AIO-Lucyna/Disease-Diagnosis-RAG-System). Mẫu BibTeX chuẩn đa tác giả nằm ở mục [Citation](#citation) phía trên hoặc có thể xuất trực tiếp từ [`CITATION.cff`](./CITATION.cff) qua nút **Cite this repository** trên GitHub.
 
 ---
 
