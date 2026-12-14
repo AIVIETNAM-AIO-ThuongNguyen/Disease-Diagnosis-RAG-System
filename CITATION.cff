@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+type: software
+message: "If you use this software or refer to the Phase 1 study, please cite the full team as below."
+title: "Disease Diagnosis RAG System: Evidence-Grounded Symptom Retrieval on DDXPlus"
+version: "0.1.0"
+date-released: "2026-07-07"
+authors:
+  - family-names: "Nguyen"
+    given-names: "Van Thuong"
+    affiliation: "AIO Vietnam 2026 — Team Med_Pharm_Bio_Nexus"
+  - family-names: "Nguyen"
+    given-names: "Minh Tu"
+    affiliation: "AIO Vietnam 2026 — Team Med_Pharm_Bio_Nexus"
+  - family-names: "Nguyen"
+    given-names: "Thi Diem Huong"
+    affiliation: "AIO Vietnam 2026 — Team Med_Pharm_Bio_Nexus"
+  - family-names: "Vuong"
+    given-names: "Dinh Minh Tri"
+    affiliation: "AIO Vietnam 2026 — Team Med_Pharm_Bio_Nexus"
+  - family-names: "Hoang"
+    given-names: "Phuoc Nguyen"
+    affiliation: "AIO Vietnam 2026 — Team Med_Pharm_Bio_Nexus"
+repository-code: "https://github.com/AIVIETNAM-AIO-ThuongNguyen/Disease-Diagnosis-RAG-System"
+url: "https://github.com/AIVIETNAM-AIO-Lucyna/Disease-Diagnosis-RAG-System"
+abstract: >-
+  An educational Retrieval-Augmented Generation (RAG) system for disease symptom
+  prediction built on the DDXPlus dataset (49 diseases, 223 evidences), following
+  a single-source-of-truth and zero-hallucination design grounded in an
+  ICD-10-normalized medical knowledge base. The retrieval pipeline combines BM25,
+  dense k-NN, and hybrid + RRF retrieval with cross-encoder reranking
+  (bge-reranker-base) over OpenSearch, evaluated on n = 132,448 cases during
+  Phase 1 (LLM generation and HTTP API remain TODO). This project is strictly
+  educational and is not a clinical diagnostic tool. This personal fork preserves
+  upstream provenance from AIVIETNAM-AIO-Lucyna/Disease-Diagnosis-RAG-System and
+  full five-member CRediT attribution for Team Med_Pharm_Bio_Nexus.
+keywords:
+  - retrieval-augmented-generation
+  - ddxplus
+  - icd-10
+  - opensearch
+  - hybrid-retrieval
+  - biomedical-nlp
+  - credit-taxonomy
+  - educational-benchmark
